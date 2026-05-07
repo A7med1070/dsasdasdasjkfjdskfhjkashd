@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="موقع عربي مستقبلي لوكالة فضاء خيالية باستخدام HTML وCSS فقط.">
+  <title>وكالة مدار | مستقبل الاستكشاف الفضائي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700;800&family=Orbitron:wght@500;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+
+  <div class="space-site">
+    <div class="star-layer" aria-hidden="true"></div>
+    <div class="shooting-stars" aria-hidden="true">
+      <span style="--top:12%;--delay:-1s;--duration:7s"></span>
+      <span style="--top:36%;--delay:-4s;--duration:9s"></span>
+      <span style="--top:62%;--delay:-7s;--duration:8s"></span>
+      <span style="--top:78%;--delay:-10s;--duration:11s"></span>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar" aria-label="التنقل الرئيسي">
+        <a class="brand" href="#hero" aria-label="وكالة مدار">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>وكالة مدار</span>
+        </a>
+        <div class="nav-links">
+          <a href="#missions">المهمات</a>
+          <a href="#astronauts">الطاقم</a>
+          <a href="#launch">الإطلاق</a>
+          <a href="#timeline">الخط الزمني</a>
+        </div>
+        <a class="nav-cta" href="#stats">مركز البيانات</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <img class="floating-planet planet-a" src="assets/images/planet-blue.png" alt="">
+        <img class="floating-planet planet-b" src="assets/images/planet-red.png" alt="">
+        <img class="floating-planet planet-c" src="assets/images/planet-ice.png" alt="">
+
+        <div class="hero-content">
+          <p class="eyebrow">ORBITA ARABIA | DEEP SPACE COMMAND</p>
+          <h1 id="hero-title">بوابتك إلى عصر جديد من استكشاف الفضاء.</h1>
+          <p class="hero-copy">
+            وكالة مدار تجمع بين هندسة الصواريخ، الذكاء الاصطناعي، ومدن المدار المنخفض
+            لبناء حضور بشري مستدام بين القمر والمريخ وما بعدهما.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#missions">استكشف المهمات</a>
+            <a class="btn secondary" href="#launch">مشاهدة الإطلاق</a>
+          </div>
+        </div>
+
+        <aside class="mission-control" aria-label="لوحة حالة المهمة">
+          <div class="control-screen">
+            <img src="assets/images/mission-orbit-array.png" alt="محطة مدارية فوق كوكب مضيء">
+          </div>
+          <div class="control-grid">
+            <span>المدار</span><strong>LEO-409</strong>
+            <span>السرعة</span><strong>27,400 كم/س</strong>
+            <span>الإشارة</span><strong>99.7%</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section id="missions" class="section mission-section" aria-labelledby="missions-title">
+        <div class="section-heading">
+          <p class="eyebrow">مهمات نشطة</p>
+          <h2 id="missions-title">عمليات تمتد من سطح القمر إلى محيطات أوروبا الجليدية.</h2>
+        </div>
+        <div class="mission-grid">
+          <article class="mission-card featured">
+            <img src="assets/images/mission-lunar-gate.png" alt="بوابة قمرية وقاعدة على سطح رمادي">
+            <div>
+              <span class="badge">LUNAR GATE</span>
+              <h3>بوابة القمر الجنوبية</h3>
+              <p>إنشاء محطة عبور لوجستية فوق حافة فوهة شاكليتون لدعم الرحلات البشرية طويلة المدى.</p>
+            </div>
+          </article>
+          <article class="mission-card">
+            <img src="assets/images/mission-mars-dawn.png" alt="قاعدة بحثية فوق تضاريس مريخية حمراء">
+            <div>
+              <span class="badge">MARS DAWN</span>
+              <h3>فجر المريخ</h3>
+              <p>مركبات مستقلة تحلل التربة وتجهز أول مهبط مأهول في وادي مارينر.</p>
+            </div>
+          </article>
+          <article class="mission-card">
+            <img src="assets/images/mission-europa-ocean.png" alt="منشأة علمية على قمر جليدي">
+            <div>
+              <span class="badge">EUROPA BLUE</span>
+              <h3>محيط أوروبا</h3>
+              <p>مسبار حراري يخترق الجليد ويرسل قياسات حيوية من المحيط الداخلي.</p>
+            </div>
+          </article>
+          <article class="mission-card">
+            <img src="assets/images/mission-orbit-array.png" alt="مصفوفة ألواح شمسية في مدار عميق">
+            <div>
+              <span class="badge">ORBIT ARRAY</span>
+              <h3>مصفوفة المدار</h3>
+              <p>شبكة اتصالات ليزرية تربط المركبات الأرضية بالمحطات المدارية بزمن تأخير منخفض.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-strip" aria-label="كواكب مستهدفة">
+        <img src="assets/images/planet-red.png" alt="كوكب أحمر">
+        <img src="assets/images/planet-blue.png" alt="كوكب أزرق بحلقات">
+        <img src="assets/images/planet-gold.png" alt="كوكب ذهبي بحلقات">
+        <img src="assets/images/planet-violet.png" alt="كوكب بنفسجي">
+        <img src="assets/images/planet-ice.png" alt="كوكب جليدي">
+      </section>
+
+      <section id="astronauts" class="section astronauts-section" aria-labelledby="astronauts-title">
+        <div class="section-heading">
+          <p class="eyebrow">رواد الجيل القادم</p>
+          <h2 id="astronauts-title">طاقم عربي مدرب للمدار والقمر والرحلات العميقة.</h2>
+        </div>
+        <div class="astronaut-grid">
+          <article class="astronaut-card">
+            <img src="assets/images/astronaut-amal.png" alt="رائدة الفضاء آمال راشد">
+            <div>
+              <span>قائدة مهمة</span>
+              <h3>آمال راشد</h3>
+              <p>هندسة مدارية ومناورات الالتحام الذاتي.</p>
+            </div>
+          </article>
+          <article class="astronaut-card">
+            <img src="assets/images/astronaut-yazan.png" alt="رائد الفضاء يزن الشمري">
+            <div>
+              <span>طيار اختبار</span>
+              <h3>يزن الشمري</h3>
+              <p>أنظمة دفع قابلة لإعادة الاستخدام ورحلات شبه مدارية.</p>
+            </div>
+          </article>
+          <article class="astronaut-card">
+            <img src="assets/images/astronaut-lina.png" alt="رائدة الفضاء لينا فاضل">
+            <div>
+              <span>عالمة أحياء</span>
+              <h3>لينا فاضل</h3>
+              <p>مختبرات الجاذبية الصغرى وتجارب الزراعة المدارية.</p>
+            </div>
+          </article>
+          <article class="astronaut-card">
+            <img src="assets/images/astronaut-samir.png" alt="رائد الفضاء سمير ناصر">
+            <div>
+              <span>مهندس اتصالات</span>
+              <h3>سمير ناصر</h3>
+              <p>شبكات ليزر بين الكواكب وخرائط الملاحة العميقة.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="launch" class="launch-section" aria-labelledby="launch-title">
+        <div class="launch-image">
+          <img src="assets/images/rocket-launch.png" alt="صاروخ ينطلق من منصة فضائية وسط نجوم ودخان">
+        </div>
+        <div class="launch-copy">
+          <p class="eyebrow">نافذة الإطلاق القادمة</p>
+          <h2 id="launch-title">صاروخ "برق 9" جاهز لعبور الغلاف الجوي.</h2>
+          <p>
+            نظام دفع قابل لإعادة الاستخدام، كبسولة مأهولة، ومصفوفة تحكم حرارية مصممة
+            للرحلات التي تبدأ من المدار ولا تنتهي عنده.
+          </p>
+          <div class="telemetry">
+            <div><span>الحمولة</span><strong>18.4 طن</strong></div>
+            <div><span>الوجهة</span><strong>بوابة القمر</strong></div>
+            <div><span>العد التنازلي</span><strong>T-09:42:18</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline" class="section timeline-section" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <p class="eyebrow">الخط الزمني</p>
+          <h2 id="timeline-title">خارطة طريق تمتد حتى أول مدينة مدارية عربية.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <img src="assets/images/mission-orbit-array.png" alt="محطة مدارية">
+            <div><time>2026</time><h3>إطلاق شبكة مدار-1</h3><p>أول ثلاث محطات اتصالات ليزرية فوق المدار المنخفض.</p></div>
+          </article>
+          <article class="timeline-item">
+            <img src="assets/images/mission-lunar-gate.png" alt="قاعدة قمرية">
+            <div><time>2028</time><h3>بوابة القمر الجنوبية</h3><p>هبوط روبوتي وبناء وحدات الطاقة الأولى على السطح.</p></div>
+          </article>
+          <article class="timeline-item">
+            <img src="assets/images/mission-mars-dawn.png" alt="مهمة مريخية">
+            <div><time>2031</time><h3>قافلة فجر المريخ</h3><p>مركبات شحن ذاتية تصل قبل أول طاقم بشري بثلاث سنوات.</p></div>
+          </article>
+          <article class="timeline-item">
+            <img src="assets/images/mission-europa-ocean.png" alt="مسبار أوروبا">
+            <div><time>2035</time><h3>مسبار أوروبا الأزرق</h3><p>أول مختبر عربي يرسل قياسات من محيط خارج الأرض.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stats" class="stats-section" aria-labelledby="stats-title">
+        <img class="stats-planet" src="assets/images/planet-gold.png" alt="">
+        <div class="section-heading">
+          <p class="eyebrow">مركز البيانات</p>
+          <h2 id="stats-title">أرقام تشغيلية لبرنامج فضاء كامل.</h2>
+        </div>
+        <div class="stats-grid">
+          <article><span>مهمات نشطة</span><strong>27</strong><p>بين مدار منخفض، قمر، ومريخ.</p></article>
+          <article><span>أقمار صناعية</span><strong>148</strong><p>اتصالات، طقس فضائي، وملاحة.</p></article>
+          <article><span>كفاءة إعادة الاستخدام</span><strong>91%</strong><p>مراحل صاروخية تعود للمنصة.</p></article>
+          <article><span>بيانات يومية</span><strong>8.6PB</strong><p>معالجة عبر مركز تحكم مداري.</p></article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
